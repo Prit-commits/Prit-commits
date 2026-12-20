@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=3CCF7A&center=true&vCenter=true&width=700&lines=Data+%26+Cloud+Automation+Engineer;Building+reliable+data+pipelines+on+Google+Cloud;Open+to+Data+Engineer+roles" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=3CCF7A&center=true&vCenter=true&width=800&lines=Data+%26+Cloud+Automation+Engineer;Building+data+pipelines+on+Google+Cloud;Open+to+Data+Engineer+roles" alt="Typing intro" />
 
 <a href="https://prithivijeyan-t-s.netlify.app"><img src="https://img.shields.io/badge/Portfolio-prithvi.data-00463c?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/prithivijeyan-t-s-b3a8b0210/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -21,10 +21,10 @@ WHERE  github = 'Prit-commits';
 
 ```mermaid
 flowchart LR
-    A[⏰ Cloud Scheduler] --> B[📦 Read JSON<br/>Cloud Storage]
-    B --> C[🔍 Validate & flag<br/>Python on Cloud Run]
-    C --> D[📊 Excel report]
-    D --> E[💬 Teams channel]
+    A[⏰ Scheduler] --> B[📦 Cloud Storage]
+    B --> C[🔍 Validate]
+    C --> D[📊 Report]
+    D --> E[💬 Teams]
 ```
 
 A scheduled data validation pipeline that checks failed-order JSON records, flags bad data and delivers a ready-to-use exception report. It replaced **2+ hours/day** of manual work and cut the effort by **~90%** (production version at work, details anonymised).
